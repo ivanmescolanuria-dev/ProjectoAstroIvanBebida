@@ -1,0 +1,108 @@
+---
+const productes = [
+  {
+    nom: "BeastMode Café",
+    desc: "L'impuls perfecte amb el sabor intens del millor cafè per activar el teu focus mental.",
+    img: "/Lata1.png", 
+    link: "/Products/Cafe" 
+  },
+  {
+    nom: "BeastMode Chocolate",
+    desc: "Energia pura amb un toc dolç i de xocolata premium. Màxima potència i rendiment.",
+    img: "/Lata2.png",
+    link: "/Products/Chocolate"
+  },
+  {
+    nom: "BeastMode Frambuesa",
+    desc: "Un xoc àcid i refrescant de gerds salvatges. Senteix el voltatge fruiter.",
+    img: "/Lata3.png",
+    link: "/Products/Frambuesa"
+  },
+  {
+    nom: "BeastMode Menta",
+    desc: "Frescor glacial instantània per mantenir un enfocament nítid i lliure de distraccions.",
+    img: "/Lata4.png",
+    link: "/Products/Menta"
+  }
+];
+---
+
+<section id="productes" class="parallax">
+  
+  <div class="content">
+    
+    <div class="text-center mb-20">
+      <span class="text-xs font-bold tracking-widest uppercase text-[#e31b23] block mb-2">Explora les nostres begudes</span>
+      <h2 class="font-display text-3xl md:text-5xl font-black uppercase tracking-tight text-white">
+        Tria la teva font de poder
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-7xl mx-auto">
+      {productes.map((prod) => (
+        <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between items-center text-center hover:border-zinc-700 hover:bg-zinc-900/90 transition-all duration-300 group">
+          
+          <div class="h-64 mb-6 flex items-center justify-center relative w-full">
+            <div class="absolute inset-0 bg-white/5 rounded-full blur-2xl scale-50 group-hover:scale-90 transition-transform duration-500"></div>
+            <img 
+              src={prod.img} 
+              alt={prod.nom} 
+              class="h-full object-contain transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 drop-shadow-[0_20px_20px_rgba(0,0,0,0.6)] z-10"
+            />
+          </div>
+
+          <div class="w-full">
+            <h3 class="text-lg font-bold uppercase mb-2 text-white group-hover:text-[#e31b23] transition-colors">{prod.nom}</h3>
+            <p class="text-zinc-400 text-xs mb-6 px-2 line-clamp-2">{prod.desc}</p>
+            
+            <a 
+              href={prod.link} 
+              class="block w-full bg-[#e31b23] hover:bg-red-700 text-white font-bold py-3 px-4 rounded-xl uppercase tracking-wider text-[10px] transition-all"
+            >
+              Veure Producte
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
+
+<style>
+.parallax {
+ 
+  background-image: url('/imgparad.jpg');
+  min-height: 80vh;
+
+
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.content {
+
+  background: rgba(5, 5, 5, 0.8);
+  color: white;
+  padding: 6rem 2rem;
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .parallax {
+    background-attachment: scroll;
+  }
+}
+</style>

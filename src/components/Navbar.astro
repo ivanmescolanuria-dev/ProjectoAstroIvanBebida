@@ -1,0 +1,33 @@
+---
+---
+<header class="fixed top-0 left-0 w-full z-50 bg-zinc-950/70 backdrop-blur-xl border-b border-zinc-900">
+  <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+    <a href="/" class="font-display text-xl font-bold tracking-widest text-white hover:text-[#e31b23] transition-colors">
+      BEAST<span class="text-[#e31b23]">MODE</span>
+    </a>
+    
+    <nav class="hidden md:flex items-center space-x-8 text-xs font-bold tracking-widest uppercase">
+      <a href="/" class="hover:text-[#e31b23] transition-colors">Inici</a>
+      <a href="/sobre-nosotros" class="hover:text-[#e31b23] transition-colors">Sobre Nosaltres</a>
+      <a href="/#productes" class="hover:text-[#e31b23] transition-colors">Productes</a>
+      <a href="/Contacto" class="hover:text-[#e31b23] transition-colors">Contacte</a>
+    </nav>
+
+    <button class="md:hidden text-white focus:outline-none" id="menu-toggle" aria-label="Toggle Menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="hidden md:hidden bg-zinc-950 border-b border-zinc-900 px-6 py-6 space-y-4 text-center uppercase text-xs font-bold tracking-widest">
+    <a href="/" class="block py-2 text-zinc-300 hover:text-[#e31b23]">Inici</a>
+    <a href="/sobre-nosotros" class="block py-2 text-zinc-300 hover:text-[#e31b23]">Sobre Nosaltres</a>
+    <a href="/#productes" class="block py-2 text-zinc-300 hover:text-[#e31b23]">Productes</a>
+    <a href="/Contacto" class="block py-2 text-zinc-300 hover:text-[#e31b23]">Contacte</a>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  btn?.addEventListener('click', () => menu?.classList.toggle('hidden'));
+</script>

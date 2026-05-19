@@ -1,0 +1,44 @@
+---
+---
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden pt-20">
+  <video 
+    autoplay 
+    loop 
+    muted 
+    playsinline 
+    class="absolute top-0 left-0 w-full h-full object-cover z-0 opacity-30 select-none pointer-events-none"
+  >
+    <source src="/video_hero.mp4" type="video/mp4" />
+  </video>
+
+
+  <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-zinc-950/50 z-10"></div>
+
+  <div class="relative z-20 max-w-7xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <div class="text-center lg:text-left">
+      <span class="text-xs font-bold tracking-widest uppercase bg-[#e31b23]/10 text-[#e31b23] border border-[#e31b23]/20 px-4 py-2 rounded-full inline-block mb-6 animate-pulse">
+        Focus Extrem · Mode Bèstia Activat
+      </span>
+      <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tighter text-white mb-6 leading-none">
+        Activa el <br/><span class="text-[#e31b23]">BeastMode</span>
+      </h1>
+      <p class="text-zinc-400 text-lg md:text-xl max-w-lg mx-auto lg:mx-0 mb-8 font-light">
+        Combustible premium per a les teves sessions d'alt rendiment. Sense sucres, potència pura.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+        <a href="#productes" class="bg-[#e31b23] hover:bg-red-700 text-white font-bold text-xs tracking-widest uppercase px-8 py-4 rounded-xl transition-all shadow-lg shadow-red-600/20 text-center">
+          Explorar Sabors
+        </a>
+      </div>
+    </div>
+
+    <div class="hidden lg:flex justify-center items-center relative h-[500px]">
+      <div class="absolute w-72 h-72 bg-[#e31b23]/10 rounded-full filter blur-3xl"></div>
+      <img 
+        src="/Lata1.png" 
+        alt="BeastMode Can Preview" 
+        class="h-[420px] object-contain drop-shadow-[0_35px_35px_rgba(227,27,35,0.3)] animate-[bounce_4s_infinite_ease-in-out]"
+      />
+    </div>
+  </div>
+</section>
